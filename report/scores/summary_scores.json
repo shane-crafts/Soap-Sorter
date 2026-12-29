@@ -1,0 +1,61 @@
+{
+ "train": {
+  "n": 595,
+  "accuracy": 0.9949579831932773,
+  "precision_defective": 0.9968051118210862,
+  "recall_defective": 0.9936305732484076,
+  "precision_good": 0.9929078014184397,
+  "recall_good": 0.99644128113879,
+  "tp": 312,
+  "fn": 2,
+  "fp": 1,
+  "tn": 280,
+  "auc": 0.99988666500442
+ },
+ "val": {
+  "n": 145,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 77,
+  "fn": 0,
+  "fp": 0,
+  "tn": 68,
+  "auc": 1.0
+ },
+ "test": {
+  "n": 143,
+  "accuracy": 0.993006993006993,
+  "precision_defective": 1.0,
+  "recall_defective": 0.987012987012987,
+  "precision_good": 0.9850746268656716,
+  "recall_good": 1.0,
+  "tp": 76,
+  "fn": 1,
+  "fp": 0,
+  "tn": 66,
+  "auc": 1.0
+ },
+ "test_at_threshold_0.30": {
+  "n": 143,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 77,
+  "fn": 0,
+  "fp": 0,
+  "tn": 66
+ },
+ "leave_one_brand_out_mean": {
+  "accuracy": 0.7517355873558681,
+  "recall_defective": 0.8323538467110981,
+  "precision_defective": 0.7111982865098748,
+  "recall_good": 0.6485587491392553,
+  "auc": 0.9138040602236278
+ },
+ "threshold": 0.43
+}

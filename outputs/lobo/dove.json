@@ -1,0 +1,33 @@
+{
+ "brand": "dove",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.43,
+ "n_train": 693,
+ "n_val": 127,
+ "test": {
+  "n": 63,
+  "accuracy": 0.6349206349206349,
+  "precision_defective": 0.6666666666666666,
+  "recall_defective": 0.5625,
+  "precision_good": 0.6111111111111112,
+  "recall_good": 0.7096774193548387,
+  "tp": 18,
+  "fn": 14,
+  "fp": 9,
+  "tn": 22
+ },
+ "test_at_0.5": {
+  "n": 63,
+  "accuracy": 0.6507936507936508,
+  "precision_defective": 0.6923076923076923,
+  "recall_defective": 0.5625,
+  "precision_good": 0.6216216216216216,
+  "recall_good": 0.7419354838709677,
+  "tp": 18,
+  "fn": 14,
+  "fp": 8,
+  "tn": 23
+ },
+ "auc": 0.7127016129032258
+}

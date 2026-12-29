@@ -1,0 +1,33 @@
+{
+ "brand": "mysore",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.39,
+ "n_train": 693,
+ "n_val": 130,
+ "test": {
+  "n": 60,
+  "accuracy": 0.7833333333333333,
+  "precision_defective": 0.7045454545454546,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 0.5517241379310345,
+  "tp": 31,
+  "fn": 0,
+  "fp": 13,
+  "tn": 16
+ },
+ "test_at_0.5": {
+  "n": 60,
+  "accuracy": 0.8333333333333334,
+  "precision_defective": 0.7560975609756098,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 0.6551724137931034,
+  "tp": 31,
+  "fn": 0,
+  "fp": 10,
+  "tn": 19
+ },
+ "auc": 0.9922135706340378
+}

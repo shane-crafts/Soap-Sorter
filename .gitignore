@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+.venv-tflite/
+.piptmp/
+
+# Generated / rebuildable
+datasets/
+captures/
+logs/
+firmware/.pio/
+.platformio/
+
+# Local settings created on first run
+pi_sorter_config.json
+sorter_config.json
+
+# Secrets
+.env
+*.key
+id_*

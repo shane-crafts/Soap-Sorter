@@ -1,0 +1,10 @@
+# Raspberry Pi 4 (Raspberry Pi OS 64-bit Bookworm, Python 3.11).
+# Create the venv WITH system packages so the preinstalled gpiozero + lgpio are available:
+#   python3 -m venv --system-site-packages ~/soap-sorter/.venv
+#   ~/soap-sorter/.venv/bin/pip install -r requirements-pi.txt
+numpy
+pillow
+onnxruntime
+opencv-python-headless
+rpi-hardware-pwm
+# gpiozero and lgpio come from apt (python3-gpiozero, python3-lgpio), preinstalled on Pi OS

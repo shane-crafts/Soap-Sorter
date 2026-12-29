@@ -1,0 +1,33 @@
+{
+ "brand": "fiama",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.28,
+ "n_train": 692,
+ "n_val": 129,
+ "test": {
+  "n": 62,
+  "accuracy": 0.4838709677419355,
+  "precision_defective": 0.5,
+  "recall_defective": 0.59375,
+  "precision_good": 0.4583333333333333,
+  "recall_good": 0.36666666666666664,
+  "tp": 19,
+  "fn": 13,
+  "fp": 19,
+  "tn": 11
+ },
+ "test_at_0.5": {
+  "n": 62,
+  "accuracy": 0.532258064516129,
+  "precision_defective": 0.5483870967741935,
+  "recall_defective": 0.53125,
+  "precision_good": 0.5161290322580645,
+  "recall_good": 0.5333333333333333,
+  "tp": 17,
+  "fn": 15,
+  "fp": 14,
+  "tn": 16
+ },
+ "auc": 0.5447916666666667
+}

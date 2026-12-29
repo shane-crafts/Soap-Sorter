@@ -1,0 +1,33 @@
+{
+ "brand": "hamam",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.56,
+ "n_train": 693,
+ "n_val": 131,
+ "test": {
+  "n": 59,
+  "accuracy": 0.9152542372881356,
+  "precision_defective": 1.0,
+  "recall_defective": 0.8275862068965517,
+  "precision_good": 0.8571428571428571,
+  "recall_good": 1.0,
+  "tp": 24,
+  "fn": 5,
+  "fp": 0,
+  "tn": 30
+ },
+ "test_at_0.5": {
+  "n": 59,
+  "accuracy": 0.9322033898305084,
+  "precision_defective": 1.0,
+  "recall_defective": 0.8620689655172413,
+  "precision_good": 0.8823529411764706,
+  "recall_good": 1.0,
+  "tp": 25,
+  "fn": 4,
+  "fp": 0,
+  "tn": 30
+ },
+ "auc": 0.9977011494252873
+}

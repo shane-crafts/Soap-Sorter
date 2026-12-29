@@ -1,0 +1,33 @@
+{
+ "brand": "rin",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.54,
+ "n_train": 689,
+ "n_val": 131,
+ "test": {
+  "n": 63,
+  "accuracy": 0.7619047619047619,
+  "precision_defective": 0.6739130434782609,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 0.53125,
+  "tp": 31,
+  "fn": 0,
+  "fp": 15,
+  "tn": 17
+ },
+ "test_at_0.5": {
+  "n": 63,
+  "accuracy": 0.746031746031746,
+  "precision_defective": 0.6595744680851063,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 0.5,
+  "tp": 31,
+  "fn": 0,
+  "fp": 16,
+  "tn": 16
+ },
+ "auc": 1.0
+}

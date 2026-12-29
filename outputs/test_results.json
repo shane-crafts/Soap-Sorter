@@ -1,0 +1,225 @@
+{
+ "imgsz": 320,
+ "epochs": 40,
+ "threshold": 0.43,
+ "val_f2_defective": 1.0,
+ "split_sizes": {
+  "train": 595,
+  "val": 145,
+  "test": 143
+ },
+ "val": {
+  "n": 145,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 77,
+  "fn": 0,
+  "fp": 0,
+  "tn": 68
+ },
+ "test": {
+  "n": 143,
+  "accuracy": 0.993006993006993,
+  "precision_defective": 1.0,
+  "recall_defective": 0.987012987012987,
+  "precision_good": 0.9850746268656716,
+  "recall_good": 1.0,
+  "tp": 76,
+  "fn": 1,
+  "fp": 0,
+  "tn": 66
+ },
+ "test_at_0.5": {
+  "n": 143,
+  "accuracy": 0.993006993006993,
+  "precision_defective": 1.0,
+  "recall_defective": 0.987012987012987,
+  "precision_good": 0.9850746268656716,
+  "recall_good": 1.0,
+  "tp": 76,
+  "fn": 1,
+  "fp": 0,
+  "tn": 66
+ },
+ "test_auc": 1.0,
+ "test_per_brand": {
+  "brandA": {
+   "n": 10,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 0,
+   "fp": 0,
+   "tn": 5
+  },
+  "brandB": {
+   "n": 10,
+   "accuracy": 0.9,
+   "precision_defective": 1.0,
+   "recall_defective": 0.8333333333333334,
+   "precision_good": 0.8,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 1,
+   "fp": 0,
+   "tn": 4
+  },
+  "brandC": {
+   "n": 11,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 5
+  },
+  "brandD": {
+   "n": 10,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  },
+  "brandE": {
+   "n": 10,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 0,
+   "fp": 0,
+   "tn": 5
+  },
+  "dettol": {
+   "n": 12,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 6
+  },
+  "dove": {
+   "n": 11,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 5
+  },
+  "fiama": {
+   "n": 10,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  },
+  "hamam": {
+   "n": 9,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  },
+  "lifeboy": {
+   "n": 10,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  },
+  "mysore": {
+   "n": 11,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 0,
+   "fp": 0,
+   "tn": 6
+  },
+  "patanjali": {
+   "n": 8,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 4,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  },
+  "rin": {
+   "n": 12,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 6,
+   "fn": 0,
+   "fp": 0,
+   "tn": 6
+  },
+  "vim": {
+   "n": 9,
+   "accuracy": 1.0,
+   "precision_defective": 1.0,
+   "recall_defective": 1.0,
+   "precision_good": 1.0,
+   "recall_good": 1.0,
+   "tp": 5,
+   "fn": 0,
+   "fp": 0,
+   "tn": 4
+  }
+ },
+ "test_errors": [
+  {
+   "src": "data\\defective\\brandB_defective\\brandB_defective_0010.png",
+   "true": "defective",
+   "p_defective": 0.3469
+  }
+ ]
+}

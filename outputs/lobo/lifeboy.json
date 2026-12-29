@@ -1,0 +1,33 @@
+{
+ "brand": "lifeboy",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.48,
+ "n_train": 687,
+ "n_val": 134,
+ "test": {
+  "n": 62,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 32,
+  "fn": 0,
+  "fp": 0,
+  "tn": 30
+ },
+ "test_at_0.5": {
+  "n": 62,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 32,
+  "fn": 0,
+  "fp": 0,
+  "tn": 30
+ },
+ "auc": 1.0
+}

@@ -1,0 +1,33 @@
+{
+ "brand": "dettol",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.39,
+ "n_train": 683,
+ "n_val": 130,
+ "test": {
+  "n": 70,
+  "accuracy": 0.44285714285714284,
+  "precision_defective": 0.0,
+  "recall_defective": 0.0,
+  "precision_good": 0.44285714285714284,
+  "recall_good": 1.0,
+  "tp": 0,
+  "fn": 39,
+  "fp": 0,
+  "tn": 31
+ },
+ "test_at_0.5": {
+  "n": 70,
+  "accuracy": 0.44285714285714284,
+  "precision_defective": 0.0,
+  "recall_defective": 0.0,
+  "precision_good": 0.44285714285714284,
+  "recall_good": 1.0,
+  "tp": 0,
+  "fn": 39,
+  "fp": 0,
+  "tn": 31
+ },
+ "auc": 0.9148056244830438
+}

@@ -1,0 +1,2060 @@
+{
+ "corrupt": [],
+ "image_sizes": {
+  "1280x720": 883
+ },
+ "exact_duplicate_groups": [],
+ "near_duplicate_pairs": [
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0002.jpg",
+   "mad": 1.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0004.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0006.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0008.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0018.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0025.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0026.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0027.jpg",
+   "mad": 0.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0029.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0030.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0031.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0032.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0033.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0034.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0035.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0036.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0037.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0040.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dettol_defective\\dettol_defective_0041.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0002.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0004.jpg",
+   "mad": 0.9,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0006.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0008.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0010.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0012.jpg",
+   "mad": 0.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0014.jpg",
+   "mad": 1.02,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0016.jpg",
+   "mad": 1.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0019.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0020.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0021.jpg",
+   "mad": 0.9,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0023.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0025.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0026.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0027.jpg",
+   "mad": 0.81,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0029.jpg",
+   "mad": 0.86,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0031.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\dove_defective\\dove_defective_0032.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0002.jpg",
+   "mad": 1.18,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0010.jpg",
+   "mad": 1.0,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0011.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0010.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0011.jpg",
+   "mad": 0.97,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0012.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0013.jpg",
+   "mad": 0.79,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0012.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0014.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0014.jpg",
+   "mad": 1.16,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0016.jpg",
+   "mad": 0.98,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0017.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0017.jpg",
+   "mad": 0.98,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0019.jpg",
+   "mad": 0.76,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0020.jpg",
+   "mad": 1.05,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0020.jpg",
+   "mad": 1.02,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0022.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0023.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0023.jpg",
+   "mad": 1.07,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0025.jpg",
+   "mad": 0.89,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0026.jpg",
+   "mad": 1.34,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0026.jpg",
+   "mad": 1.08,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0028.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0029.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0029.jpg",
+   "mad": 1.09,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0030.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0031.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0030.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0032.jpg",
+   "mad": 0.46,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0031.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\fiama_defective\\fiama_defective_0032.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0002.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0004.jpg",
+   "mad": 1.53,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0006.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0008.jpg",
+   "mad": 0.73,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0010.jpg",
+   "mad": 0.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0012.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0014.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0016.jpg",
+   "mad": 0.71,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0018.jpg",
+   "mad": 0.76,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0020.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0024.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0026.jpg",
+   "mad": 1.34,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\hamam_defective\\hamam_defective_0029.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0002.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0004.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0006.jpg",
+   "mad": 1.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0008.jpg",
+   "mad": 1.42,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0010.jpg",
+   "mad": 1.29,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0017.jpg",
+   "mad": 1.05,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0020.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0021.jpg",
+   "mad": 0.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0023.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0026.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0028.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0029.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0030.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0031.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\lifeboy_defective\\lifeboy_defective_0032.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0002.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0003.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0002.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0003.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0005.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0006.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0006.jpg",
+   "mad": 0.56,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0008.jpg",
+   "mad": 0.8,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0009.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0008.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0009.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0010.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0011.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0010.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0012.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0012.jpg",
+   "mad": 0.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0014.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0015.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0014.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0015.jpg",
+   "mad": 0.96,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0017.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0018.jpg",
+   "mad": 0.93,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0018.jpg",
+   "mad": 0.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0020.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0021.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0020.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0021.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0023.jpg",
+   "mad": 1.51,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0024.jpg",
+   "mad": 0.81,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0024.jpg",
+   "mad": 1.35,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0026.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0027.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0029.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0030.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\mysore_defective\\mysore_defective_0031.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0002.jpg",
+   "mad": 0.6,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0003.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0002.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0003.jpg",
+   "mad": 0.71,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0005.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0006.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0007.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0008.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0009.jpg",
+   "mad": 1.22,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0008.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0010.jpg",
+   "mad": 0.95,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0010.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0012.jpg",
+   "mad": 1.25,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0016.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0018.jpg",
+   "mad": 0.73,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\patanjali_defective\\patanjali_defective_0020.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0002.jpg",
+   "mad": 0.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0004.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0006.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0008.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0010.jpg",
+   "mad": 0.6,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0012.jpg",
+   "mad": 0.76,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0014.jpg",
+   "mad": 0.87,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0016.jpg",
+   "mad": 0.74,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0018.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0020.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0024.jpg",
+   "mad": 1.28,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0026.jpg",
+   "mad": 0.6,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0029.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0030.jpg",
+   "mad": 1.13,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0033.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\rin_defective\\rin_defective_0034.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0002.jpg",
+   "mad": 0.97,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0004.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0006.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0008.jpg",
+   "mad": 0.81,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0010.jpg",
+   "mad": 0.76,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0012.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0014.jpg",
+   "mad": 1.11,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0016.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0018.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0020.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0021.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0023.jpg",
+   "mad": 0.88,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0025.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0028.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0029.jpg",
+   "mad": 0.76,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\defective\\vim_defective\\vim_defective_0029.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0001.png",
+   "b": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0002.png",
+   "mad": 1.91,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0002.png",
+   "b": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0006.png",
+   "mad": 1.2,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0003.png",
+   "b": "D:\\soap-sorter\\data\\good\\brandC_good\\brandC_good_0004.png",
+   "mad": 1.04,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0002.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0004.jpg",
+   "mad": 0.97,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0006.jpg",
+   "mad": 0.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0008.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0010.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0012.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0014.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0016.jpg",
+   "mad": 0.99,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0018.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0020.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0022.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0024.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0026.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0028.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0029.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dettol_good\\dettol_good_0030.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0002.jpg",
+   "mad": 0.79,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0004.jpg",
+   "mad": 1.26,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0006.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0008.jpg",
+   "mad": 0.81,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0010.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0012.jpg",
+   "mad": 0.96,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0014.jpg",
+   "mad": 0.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0016.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0018.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0020.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0022.jpg",
+   "mad": 1.09,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0030.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\dove_good\\dove_good_0031.jpg",
+   "mad": 0.71,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0005.jpg",
+   "mad": 1.79,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0006.jpg",
+   "mad": 1.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0008.jpg",
+   "mad": 1.38,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0009.jpg",
+   "mad": 1.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0008.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0009.jpg",
+   "mad": 1.74,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0014.jpg",
+   "mad": 1.08,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0015.jpg",
+   "mad": 1.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0016.jpg",
+   "mad": 1.16,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0014.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0015.jpg",
+   "mad": 1.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0014.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0016.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0016.jpg",
+   "mad": 1.24,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0017.jpg",
+   "mad": 1.19,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0017.jpg",
+   "mad": 1.92,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0019.jpg",
+   "mad": 1.43,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0020.jpg",
+   "mad": 1.9,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0023.jpg",
+   "mad": 1.83,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\fiama_good\\fiama_good_0026.jpg",
+   "mad": 0.85,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0002.jpg",
+   "mad": 0.78,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0003.jpg",
+   "mad": 1.28,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0002.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0003.jpg",
+   "mad": 1.25,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0005.jpg",
+   "mad": 1.02,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0006.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0006.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0008.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0010.jpg",
+   "mad": 0.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0012.jpg",
+   "mad": 0.73,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0014.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0016.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0018.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0020.jpg",
+   "mad": 0.77,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0022.jpg",
+   "mad": 0.96,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0024.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0026.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0028.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0029.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\hamam_good\\hamam_good_0030.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0002.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0006.jpg",
+   "mad": 0.56,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0008.jpg",
+   "mad": 1.09,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0010.jpg",
+   "mad": 1.29,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0012.jpg",
+   "mad": 0.95,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0014.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0016.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0020.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0023.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0026.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0028.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0029.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\lifeboy_good\\lifeboy_good_0030.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0003.jpg",
+   "mad": 0.57,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0005.jpg",
+   "mad": 1.06,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0006.jpg",
+   "mad": 1.16,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0006.jpg",
+   "mad": 0.87,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0009.jpg",
+   "mad": 1.73,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0008.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0009.jpg",
+   "mad": 1.34,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0010.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0011.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0010.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0012.jpg",
+   "mad": 0.6,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0012.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0014.jpg",
+   "mad": 1.48,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0015.jpg",
+   "mad": 1.26,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0016.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0017.jpg",
+   "mad": 1.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0019.jpg",
+   "mad": 0.73,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0020.jpg",
+   "mad": 0.79,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0020.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0022.jpg",
+   "mad": 0.65,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0023.jpg",
+   "mad": 0.56,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0022.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0023.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0025.jpg",
+   "mad": 0.71,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0026.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0025.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0026.jpg",
+   "mad": 0.84,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0028.jpg",
+   "mad": 0.9,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0027.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0029.jpg",
+   "mad": 1.03,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\mysore_good\\mysore_good_0029.jpg",
+   "mad": 0.56,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0004.jpg",
+   "mad": 0.75,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0006.jpg",
+   "mad": 0.68,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0008.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0010.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0012.jpg",
+   "mad": 1.62,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0014.jpg",
+   "mad": 0.82,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0016.jpg",
+   "mad": 1.06,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0018.jpg",
+   "mad": 0.63,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0020.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\patanjali_good\\patanjali_good_0022.jpg",
+   "mad": 0.9,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0002.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0003.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0004.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0005.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0006.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0007.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0010.jpg",
+   "mad": 0.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0012.jpg",
+   "mad": 0.59,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0014.jpg",
+   "mad": 0.8,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0016.jpg",
+   "mad": 0.7,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0017.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0018.jpg",
+   "mad": 0.71,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0019.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0020.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0022.jpg",
+   "mad": 0.69,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0024.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0025.jpg",
+   "mad": 0.66,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0026.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0027.jpg",
+   "mad": 1.58,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\rin_good\\rin_good_0029.jpg",
+   "mad": 0.6,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0001.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0002.jpg",
+   "mad": 0.64,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0003.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0004.jpg",
+   "mad": 1.22,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0005.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0006.jpg",
+   "mad": 1.03,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0007.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0008.jpg",
+   "mad": 1.4,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0009.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0010.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0011.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0012.jpg",
+   "mad": 0.87,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0013.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0014.jpg",
+   "mad": 0.72,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0015.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0016.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0018.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0019.jpg",
+   "mad": 0.67,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0021.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0022.jpg",
+   "mad": 0.99,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0023.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0024.jpg",
+   "mad": 0.79,
+   "cross_label": false,
+   "cross_brand": false
+  },
+  {
+   "a": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0028.jpg",
+   "b": "D:\\soap-sorter\\data\\good\\vim_good\\vim_good_0029.jpg",
+   "mad": 0.61,
+   "cross_label": false,
+   "cross_brand": false
+  }
+ ],
+ "folder_problems": [],
+ "brands_missing_good": [],
+ "brands_missing_defective": [],
+ "expected_brands_not_found": [],
+ "unexpected_brands": [],
+ "counts": [
+  {
+   "brand": "brandA",
+   "good": 31,
+   "defective": 36
+  },
+  {
+   "brand": "brandB",
+   "good": 30,
+   "defective": 41
+  },
+  {
+   "brand": "brandC",
+   "good": 29,
+   "defective": 42
+  },
+  {
+   "brand": "brandD",
+   "good": 30,
+   "defective": 40
+  },
+  {
+   "brand": "brandE",
+   "good": 31,
+   "defective": 34
+  },
+  {
+   "brand": "dettol",
+   "good": 31,
+   "defective": 39
+  },
+  {
+   "brand": "dove",
+   "good": 31,
+   "defective": 32
+  },
+  {
+   "brand": "fiama",
+   "good": 30,
+   "defective": 32
+  },
+  {
+   "brand": "hamam",
+   "good": 30,
+   "defective": 29
+  },
+  {
+   "brand": "lifeboy",
+   "good": 30,
+   "defective": 32
+  },
+  {
+   "brand": "mysore",
+   "good": 29,
+   "defective": 31
+  },
+  {
+   "brand": "patanjali",
+   "good": 22,
+   "defective": 20
+  },
+  {
+   "brand": "rin",
+   "good": 32,
+   "defective": 31
+  },
+  {
+   "brand": "vim",
+   "good": 29,
+   "defective": 29
+  }
+ ]
+}

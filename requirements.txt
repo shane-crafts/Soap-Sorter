@@ -1,0 +1,16 @@
+# Training/eval venv (Python 3.12). CPU PyTorch:
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.14.1+cpu
+torchvision==0.29.1+cpu
+ultralytics==8.4.182
+onnx==1.23.2
+onnxruntime==1.31.0
+onnxslim==0.1.98
+numpy==2.5.2
+pillow==12.3.0
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+pandas==3.0.6
+pyserial==3.5
+# firmware build/flash tool (optional: or use the PlatformIO extension in VS Code)
+platformio==6.2.0

@@ -1,0 +1,33 @@
+{
+ "brand": "patanjali",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.4,
+ "n_train": 708,
+ "n_val": 133,
+ "test": {
+  "n": 42,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 20,
+  "fn": 0,
+  "fp": 0,
+  "tn": 22
+ },
+ "test_at_0.5": {
+  "n": 42,
+  "accuracy": 1.0,
+  "precision_defective": 1.0,
+  "recall_defective": 1.0,
+  "precision_good": 1.0,
+  "recall_good": 1.0,
+  "tp": 20,
+  "fn": 0,
+  "fp": 0,
+  "tn": 22
+ },
+ "auc": 1.0
+}

@@ -1,0 +1,10 @@
+{
+ "classes": [
+  "defective",
+  "good"
+ ],
+ "imgsz": 320,
+ "letterbox_size": 640,
+ "threshold_p_defective": 0.43,
+ "input": "RGB float32 0-1, NCHW, letterboxed (black pad) to square"
+}

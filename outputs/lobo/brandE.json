@@ -1,0 +1,33 @@
+{
+ "brand": "brandE",
+ "epochs": 12,
+ "imgsz": 320,
+ "threshold": 0.4,
+ "n_train": 684,
+ "n_val": 134,
+ "test": {
+  "n": 65,
+  "accuracy": 0.7384615384615385,
+  "precision_defective": 0.7297297297297297,
+  "recall_defective": 0.7941176470588235,
+  "precision_good": 0.75,
+  "recall_good": 0.6774193548387096,
+  "tp": 27,
+  "fn": 7,
+  "fp": 10,
+  "tn": 21
+ },
+ "test_at_0.5": {
+  "n": 65,
+  "accuracy": 0.7230769230769231,
+  "precision_defective": 0.7352941176470589,
+  "recall_defective": 0.7352941176470589,
+  "precision_good": 0.7096774193548387,
+  "recall_good": 0.7096774193548387,
+  "tp": 25,
+  "fn": 9,
+  "fp": 9,
+  "tn": 22
+ },
+ "auc": 0.8244781783681214
+}
